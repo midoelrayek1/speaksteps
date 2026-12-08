@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="SpeakSteps — English from zero, with pronunciation scoring">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0B1F7A"/>
+      <stop offset="0.65" stop-color="#1D3FD6"/>
+      <stop offset="1" stop-color="#3D6BFF"/>
+    </linearGradient>
+    <linearGradient id="mic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FFE066"/>
+      <stop offset="1" stop-color="#FFD21F"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <circle cx="1080" cy="90" r="200" fill="#ffffff" opacity="0.05"/>
+  <circle cx="120" cy="560" r="180" fill="#ffffff" opacity="0.05"/>
+
+  <!-- logo mark -->
+  <rect x="80" y="72" width="72" height="72" rx="20" fill="#ffffff" opacity="0.14"/>
+  <g transform="translate(96,88)" fill="none" stroke="#FFD21F" stroke-width="5" stroke-linecap="round">
+    <rect x="14" y="0" width="20" height="34" rx="10"/>
+    <path d="M4 20a20 20 0 0 0 40 0"/>
+    <path d="M24 40v12M14 52h20"/>
+  </g>
+
+  <text x="172" y="122" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-weight="900" font-size="40" fill="#ffffff">SpeakSteps</text>
+
+  <text x="80" y="238" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-weight="900" font-size="62" fill="#ffffff" direction="rtl">اتكلم إنجليزي بثقة</text>
+  <text x="80" y="308" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-weight="700" font-size="34" fill="#DCE4FF" direction="rtl">من الصفر لحد C1 · بمراجعة نطق بالمايك</text>
+
+  <!-- feature pills -->
+  <g font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-weight="700" font-size="24">
+    <rect x="80" y="352" width="196" height="52" rx="26" fill="#ffffff" opacity="0.14"/>
+    <text x="178" y="386" text-anchor="middle" fill="#ffffff" direction="rtl">21 وحدة</text>
+    <rect x="292" y="352" width="196" height="52" rx="26" fill="#ffffff" opacity="0.14"/>
+    <text x="390" y="386" text-anchor="middle" fill="#ffffff" direction="rtl">آيلتس سبيكينج</text>
+    <rect x="504" y="352" width="210" height="52" rx="26" fill="#ffffff" opacity="0.14"/>
+    <text x="609" y="386" text-anchor="middle" fill="#ffffff" direction="rtl">بطاقات مراجعة</text>
+    <rect x="730" y="352" width="196" height="52" rx="26" fill="#ffffff" opacity="0.14"/>
+    <text x="828" y="386" text-anchor="middle" fill="#ffffff" direction="rtl">شريك محادثة</text>
+  </g>
+
+  <!-- pronunciation score card -->
+  <g transform="translate(80,440)">
+    <rect width="1040" height="130" rx="22" fill="#ffffff" opacity="0.96"/>
+    <text x="36" y="52" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-weight="700" font-size="24" fill="#4A5684" direction="rtl">مراجعة النطق</text>
+    <text x="36" y="96" font-family="Barlow, Segoe UI, sans-serif" font-weight="700" font-size="34" fill="#0A1440">This is my pen.</text>
+    <g font-family="Barlow, Segoe UI, sans-serif" font-weight="700" font-size="24">
+      <rect x="380" y="62" width="96" height="40" rx="10" fill="#E7F6EE"/>
+      <text x="428" y="90" text-anchor="middle" fill="#0C5C36">this</text>
+      <rect x="490" y="62" width="72" height="40" rx="10" fill="#E7F6EE"/>
+      <text x="526" y="90" text-anchor="middle" fill="#0C5C36">is</text>
+      <rect x="576" y="62" width="86" height="40" rx="10" fill="#E7F6EE"/>
+      <text x="619" y="90" text-anchor="middle" fill="#0C5C36">my</text>
+      <rect x="676" y="62" width="86" height="40" rx="10" fill="#FDEBEC"/>
+      <text x="719" y="90" text-anchor="middle" fill="#8E2029">ben</text>
+    </g>
+    <text x="782" y="90" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-weight="700" font-size="21" fill="#8E2029" direction="rtl">صوت /p/ مش /b/</text>
+    <circle cx="960" cy="65" r="34" fill="none" stroke="#E6ECFA" stroke-width="10"/>
+    <path d="M960 31a34 34 0 0 1 0 68" fill="none" stroke="#13844F" stroke-width="10" stroke-linecap="round" transform="rotate(-90 960 65)"/>
+    <text x="960" y="73" text-anchor="middle" font-family="Barlow, Segoe UI, sans-serif" font-weight="700" font-size="22" fill="#0A1440">75%</text>
+  </g>
+
+  <text x="80" y="600" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-weight="700" font-size="20" fill="#C9D6FF" direction="rtl">برمجة وتطوير محمد مختار · v0-1@live.com</text>
+  <text x="1120" y="600" text-anchor="end" font-family="Cairo, Segoe UI, Tahoma, sans-serif" font-weight="700" font-size="16" fill="#9FB3E0" direction="rtl">© 2026 جميع الحقوق محفوظة</text>
+</svg>

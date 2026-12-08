@@ -1,0 +1,41 @@
+name: Verify
+
+# فحص سريع: كل السكربتات موجودة والـ JS سليم والملف الواحد محدّث
+on:
+  push:
+  pull_request:
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: '20' }
+
+      - name: Syntax check
+        run: for f in app.js units.js units2.js ielts.js shadow.js partner.js ai.js; do node --check "$f"; done
+
+      - name: Referenced files exist
+        run: |
+          missing=0
+          for f in $(grep -oE 'src="[^"]+\.js"|href="[^"]+\.css"' index.html | sed -E 's/.*="([^"]+)"/\1/'); do
+            [ -f "$f" ] || { echo "MISSING: $f"; missing=1; }
+          done
+          [ $missing -eq 0 ] && echo "كل الملفات موجودة ✅"
+
+      - name: Single-file bundle is up to date
+        run: |
+          cp speaksteps.html /tmp/before.html
+          python3 build.py
+          if diff -q /tmp/before.html speaksteps.html >/dev/null; then
+            echo "speaksteps.html محدّث ✅"
+          else
+            echo "::error::speaksteps.html قديم — شغّل python3 build.py واعمل commit"
+            exit 1
+          fi
+
+      - name: Credit present
+        run: |
+          grep -q "محمد مختار" index.html || { echo "::error::نص الكريدي اتشال من index.html"; exit 1; }
+          echo "الكريدي موجود ✅"
